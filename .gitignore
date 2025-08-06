@@ -1,0 +1,23 @@
+# Ignorar arquivos de exportação de dados
+export/export.xml
+export/export_cda.xml
+export/export.zip
+data/processed/export.xml
+export/
+*.zip
+
+# Ignorar diretórios que não devem ir para o repositório
+export/apple_health_export/
+data/
+notebooks/
+scripts/
+
+# Ignorar arquivos de ambiente e configurações locais
+*.env
+*.yml
+*.log
+.DS_Store
+
+# Ignorar arquivos temporários e de sistema
+__pycache__/
+*.pyc
